@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>WADI AL NAKHEEL | وادي النخيل — الكود البرمجي</title>
+<meta name="description" content="الكود البرمجي: تطبيق عملي على أساسيات HTML">
+<meta name="theme-color" content="#0a120e">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="bg-glow" aria-hidden="true"></div>
+<main class="stage">
+  <section class="card" aria-labelledby="t">
+    <header class="card-head">
+      <div class="dots" aria-hidden="true"><i></i><i></i><i></i></div>
+      <span class="file">index.html</span>
+      <button id="copy" class="copy" type="button">نسخ الكود</button>
+    </header>
+    <div class="intro">
+      <h1 id="t">الكود البرمجي</h1>
+      <p>تطبيق عملي على أساسيات HTML</p>
+      <p class="by">عمل الطالبة: <strong>رغد بلال المومني</strong></p>
+    </div>
+    <div class="body">
+      <div class="code-wrap" dir="ltr" tabindex="0" aria-label="كود HTML">
+        <pre><code id="code"></code></pre>
+      </div>
+      <figure class="thumb"><img src="assets/images/wadi-ghuweir-1.jpg" alt="وادي غوير في الأردن"><figcaption>الصورة المستخدمة في الكود</figcaption></figure>
+    </div>
+  </section>
+
+  <div class="run-area">
+    <button id="run" class="run" type="button">
+      <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span>
+      <span class="run-text"><strong>▶ انقر للتشغيل</strong><small>اكتشف النتيجة النهائية للمشروع</small></span>
+    </button>
+    <noscript><p><a class="run" href="wadi.html">انتقل إلى الموقع</a></p></noscript>
+  </div>
+</main>
+<div id="fade" class="fade" aria-hidden="true"></div>
+<script src="js/main.js"></script>
+</body>
+</html>
